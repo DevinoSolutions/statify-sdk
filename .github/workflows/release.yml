@@ -107,4 +107,4 @@ jobs:
             echo "Version $LOCAL is already on npm: nothing to publish."
             exit 0
           fi
-          npm publish "$TARBALL" --provenance --access public
+          npm publish "./$TARBALL" --provenance --access public
